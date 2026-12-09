@@ -45,3 +45,10 @@ d3 = {
 merged = merge_dicts(d1, d2, d3)
 
 print(merged)
+
+print(isinstance(10, int))       # True
+print(isinstance(3.14, float))   # True
+print(isinstance("Hello", str))  # True
+print(isinstance([1, 2], list))  # True
+print(isinstance(10, str))       # False
+print(isinstance({"ameen":12}, dict))# True
